@@ -1,0 +1,7 @@
+.idea
+*.iml
+*.vtt
+*.txt
+segments
+*.mp3
+localconfig.php

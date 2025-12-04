@@ -1,0 +1,458 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="robots" content="noindex">
+
+    <title>Edit | Castopod Admin</title>
+    <meta name="description" content="Castopod is an open-source hosting platform made for podcasters who want engage and interact with their audience."/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="icon" type="image/x-icon" href="https://indypod.brets.app/favicon.ico" />
+    <link rel="apple-touch-icon" href="https://indypod.brets.app/icon-180.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    <link rel='stylesheet' type='text/css' href='/themes/colors' />
+        <link rel="stylesheet" href="/assets/styles/index-JGduQic7.css"/>        <link rel="stylesheet" href="/assets/admin-BXldMZ2n.css"/>    <script type="module" src="/assets/Time-SYju5CqW.js"></script>    <script type="module" src="/assets/state-COBY3Q2G.js"></script>    <script type="module" src="/assets/Dropdown-B4a9t7Zb.js"></script>    <script type="module" src="/assets/clipboard-copy-element-define-lgq8pHU4.js"></script>    <script type="module" src="/assets/Tooltip-Bw8f6a7T.js"></script>    <script type="module" src="/assets/_commonjsHelpers-CE1G-McA.js"></script>    <script type="module" src="/assets/admin.ts-DDRH9QzB.js"></script>        <link rel="stylesheet" href="/assets/light-JeDKRO0_.css"/>    <script type="module" src="/assets/light-Ceo5mlV8.js"></script>    <script type="module" src="/assets/play-episode-button-BmILO9OW.js"></script>    <script type="module" src="/assets/state-COBY3Q2G.js"></script>    <script type="module" src="/assets/admin-audio-player.ts-CUdXVEMV.js"></script></head>
+
+<body class="relative grid items-start min-h-screen bg-base grid-cols-admin grid-rows-admin">
+    
+<header class="sticky top-0 z-[60] flex items-center h-10 text-white border-b col-span-full bg-navigation border-navigation">
+    <button type="button"
+        data-sidebar-toggler="toggler"
+        class="h-full pr-1 text-xl md:hidden focus:ring-accent focus:ring-inset" aria-label="Toggle sidebar"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 4h18v2H3zm0 7h12v2H3zm0 7h18v2H3z"/></svg></button>
+    <div class="inline-flex items-center h-full">
+        <a href="/cp-admin" class="inline-flex items-center h-full px-2 border-r border-navigation focus:ring-inset focus:ring-accent">
+            <svg class="mr-2" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M7.828 11H20v2H7.828l5.364 5.364l-1.414 1.414L4 12l7.778-7.778l1.414 1.414z"/></svg><svg class="h-6" viewBox="0 0 59 40"><path fill="#009486" d="M52.801 38.23h-8.853s-.93-1.975-1.306-2.671c-.378-.697-1.278-.668-1.278-.668H17.33s-.871-.116-1.307.668c-.464.784-1.335 2.67-1.335 2.67H5.98c-2.003 0-3.658-1.625-3.658-3.628V5.893c0-2.003 1.626-3.658 3.629-3.658h46.821c2.003 0 3.658 1.626 3.658 3.629v28.708c.029 2.003-1.626 3.657-3.629 3.657Z"/><path fill="#E7F9E4" d="M17.01 10.014h24.703c4.267-.028 7.721 3.426 7.692 7.722 0 4.238-3.454 7.692-7.692 7.692H17.01c-4.238 0-7.692-3.454-7.692-7.692 0-4.238 3.454-7.722 7.692-7.722Z"/><path fill="#009486" d="M39.768 14.804a3.773 3.773 0 0 0-3.774 3.777c0 .861.298 1.656.795 2.319 0 0 1.29-.96 3.111-.96 1.357 0 2.946.827 2.946.827.43-.63.695-1.358.695-2.186a3.773 3.773 0 0 0-3.773-3.777Zm-20.9 0a3.773 3.773 0 0 0-3.774 3.777c0 .828.265 1.557.695 2.186 0 0 1.59-.828 2.946-.828 1.821 0 3.112.96 3.112.96a3.707 3.707 0 0 0 .794-2.318 3.773 3.773 0 0 0-3.773-3.777Z"/></svg>        </a>
+        <a href="/" class="inline-flex items-center h-full px-2 text-sm font-semibold sm:px-6 hover:underline focus:ring-inset focus:ring-accent" title="Go to website">
+                <span class="hidden sm:block">Go to website</span>
+                <svg class="sm:ml-1 text-xl sm:text-base sm:opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>        </a>
+    </div>
+    <div class="inline-flex items-center h-full ml-auto">
+        <button type="button" class="relative h-full px-2 focus:ring-accent focus:ring-inset" id="notifications-dropdown" data-dropdown="button" data-dropdown-target="notifications-dropdown-menu" aria-haspopup="true" aria-expanded="false" title="Notifications" data-tooltip="bottom">
+            <svg class="text-2xl opacity-80" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M22 20H2v-2h1v-6.969C3 6.043 7.03 2 12 2s9 4.043 9 9.031V18h1zM9.5 21h5a2.5 2.5 0 0 1-5 0"/></svg>                    </button>
+                    <nav id="notifications-dropdown-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="notifications-dropdown"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="0"><span class="px-4 my-2 text-xs font-semibold tracking-wider uppercase text-skin-muted">Notifications</span><a href="https://indypod.brets.app/cp-admin/podcasts/2/notifications" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">    <div class="inline-flex items-center flex-1 text-sm align-middle">
+        <div class="relative">
+            <img src="https://indypod.brets.app/media/podcasts/lonedev/cover_tiny.webp" class="w-6 h-6 mr-2 rounded-full" loading="lazy" />
+            <span class="absolute top-0 right-1 w-2.5 h-2.5 bg-red-500 rounded-full border border-background-elevated hidden"></span>
+        </div>
+        <span class="max-w-xs truncate">The Lone Dev SemiDaily </span>
+    </div></a></nav>
+
+        <button
+            type="button"
+            class="inline-flex items-center h-full px-3 text-sm font-semibold focus:ring-inset focus:ring-accent gap-x-2"
+            id="my-account-dropdown"
+            data-dropdown="button"
+            data-dropdown-target="my-account-dropdown-menu"
+            aria-haspopup="true"
+            aria-expanded="false"><div class="relative mr-1">
+                <svg class="text-3xl opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12S6.48 2 12 2M6.023 15.416C7.491 17.606 9.695 19 12.16 19s4.669-1.393 6.136-3.584A8.97 8.97 0 0 0 12.16 13a8.97 8.97 0 0 0-6.137 2.416M12 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6"/></svg>                <img src="https://indypod.brets.app/media/podcasts/lonedev/cover_federation.png" class="absolute bottom-0 w-4 h-4 border rounded-full -right-1 border-navigation-bg" loading="lazy" />            </div>
+            <span class="hidden sm:block">spiralhead</span>
+            <svg class="ml-auto text-2xl" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m12 14l-4-4h8z"/></svg></button>
+    </div>
+            <nav id="my-account-dropdown-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="my-account-dropdown"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="0">    <nav class="flex flex-col py-2 whitespace-nowrap">
+        <span class="px-4 mb-2 text-xs font-semibold tracking-wider uppercase text-skin-muted">Choose how to interact</span>
+        <form action="/cp-admin/interact-as-actor" method="POST" class="flex flex-col">
+            <input type="hidden" name="csrf_test_name" value="d564d8338629f1340310fdd170f595eb0f4d86f7a2ce28f434724a0b62cd5393">
+                <button class="inline-flex items-center w-full px-4 py-1 hover:bg-highlight" id="interact-as-actor-2" name="actor_id" value="2">
+        <div class="inline-flex items-center flex-1 text-sm"><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_tiny.webp" class="w-6 h-6 mr-2 rounded-full" loading="lazy" /><span class="max-w-xs truncate">The Lone Dev SemiDaily </span><svg class="ml-2 bg-accent-base text-accent-contrast rounded-full" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m10 15.17l9.192-9.191l1.414 1.414L10 17.999l-6.364-6.364l1.414-1.414z"/></svg></div>
+    </button>
+        </form>
+    </nav><hr class="my-2 border border-subtle"><a href="https://indypod.brets.app/cp-admin/my-account" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">My account</a><a href="https://indypod.brets.app/cp-admin/my-account/change-password" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Change password</a><hr class="my-2 border border-subtle"><a href="https://indypod.brets.app/cp-auth/logout" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Logout</a></nav>
+</header>    
+<div data-sidebar-toggler="backdrop" role="button" tabIndex="0" aria-label="Close" class="fixed z-50 hidden w-full h-full bg-gray-800/75 md:hidden"></div>
+<aside data-sidebar-toggler="sidebar" data-toggle-class="-translate-x-full" data-hide-class="-translate-x-full" class="h-full max-h-[calc(100vh-40px)] sticky z-50 flex flex-col row-start-2 col-start-1 text-white transition duration-200 ease-in-out transform -translate-x-full border-r top-10 border-navigation bg-navigation md:translate-x-0">
+            
+<a href="/cp-admin/podcasts/2" class="flex items-center px-4 py-2 focus:ring-inset focus:ring-accent">
+    <svg class="mr-2" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M7.828 11H20v2H7.828l5.364 5.364l-1.414 1.414L4 12l7.778-7.778l1.414 1.414z"/></svg>    <img
+    src="https://indypod.brets.app/media/podcasts/lonedev/cover_tiny.webp"
+    alt="The Lone Dev SemiDaily "
+    class="object-cover w-6 h-6 rounded aspect-square"
+    loading="lazy"
+    />
+    <span class="flex-1 w-full px-2 text-xs font-semibold truncate" title="The Lone Dev SemiDaily ">The Lone Dev SemiDaily </span>
+</a>
+<div class="relative flex items-center px-4 py-2 border-y border-navigation">
+        <img
+    src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp"
+    alt="Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5"
+    class="object-cover w-16 h-16 rounded aspect-square"
+    loading="lazy"
+    />
+    <div class="flex flex-col items-start flex-1 w-48 px-2">
+        <span class="w-full font-semibold truncate" title="Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5">Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5</span>
+        <a href="/@lonedev/episodes/thanksgiving-update-and-thoughts-on-nondualism-ep-5" class="inline-flex items-center text-xs hover:underline focus:ring-accent">View episode page        <svg class="ml-1 opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>        </a>
+    </div>
+</div>
+
+<nav class="flex flex-col flex-1 py-4 overflow-y-auto">
+        <details open="open" class="bg-navigation-active [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1zm0 8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1zm10 0a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1zm1-17a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1z"/></svg>            Episode dashboard                        </div>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9">Home</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent before:opacity-100 font-semibold inline-flex items-center" href="/cp-admin/podcasts/2/episodes/9/edit">Edit episode</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9/persons">Manage persons</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9/embed">Embeddable player</a>
+                            </li>
+                    </ul>
+    </details>
+        <details  class=" [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m17.998 7l2.31-4h.7c.548 0 .992.445.992.993v16.014a1 1 0 0 1-.992.993H2.992A.993.993 0 0 1 2 20.007V3.993A1 1 0 0 1 2.992 3h3.006l-2.31 4h2.31l2.31-4h3.69l-2.31 4h2.31l2.31-4h3.69l-2.31 4z"/></svg>            Clips                            <a href="/cp-admin/podcasts/2/episodes/9/video-clips" class="px-2 ml-2 text-xs font-normal rounded-full focus:ring-accent bg-navigation-active">0</a>
+                            </div>
+                            <a href="/cp-admin/podcasts/2/episodes/9/video-clips/new" class="p-2 rounded-full shadow bg-accent-base focus:ring-accent" title="New video clip" data-tooltip="bottom">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z"/></svg>                </a>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9/video-clips">Video clips</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9/video-clips/new">New video clip</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9/soundbites">Soundbites</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/9/soundbites/new">New soundbite</a>
+                            </li>
+                    </ul>
+    </details>
+    </nav>
+        <footer class="px-2 py-2 mx-auto text-xs text-right">
+        Powered by <a class="inline-flex font-semibold hover:underline focus:ring-accent" href="https://castopod.org/" target="_blank" rel="noreferrer noopener">Castopod<svg class="ml-1 text-lg" fill="currentColor" viewBox="0 0 24 24" width="1em" height="1em"><path fill="none" d="M0,0H24V24H0Z"/><path d="M17.13,11.69a1.28,1.28,0,0,1-.26.8,2.91,2.91,0,0,0-1.09-.3,2.12,2.12,0,0,0-1.15.35,1.36,1.36,0,0,1-.29-.85,1.4,1.4,0,1,1,2.79,0ZM8.26,10.28a1.39,1.39,0,0,0-1.14,2.2,2.84,2.84,0,0,1,1.09-.3,2.12,2.12,0,0,1,1.15.35,1.36,1.36,0,0,0,.29-.85A1.39,1.39,0,0,0,8.26,10.28ZM22,7.19V17.8a1.34,1.34,0,0,1-1.34,1.35H17.17s-.36-.65-.49-.86a.57.57,0,0,0-.45-.19H7.75a.54.54,0,0,0-.46.19c-.17.23-.5.86-.5.86H3.35A1.35,1.35,0,0,1,2,17.81V7.2A1.35,1.35,0,0,1,3.34,5.85H20.65A1.35,1.35,0,0,1,22,7.19Zm-2.6,4.39a2.82,2.82,0,0,0-2.84-2.86H7.43a2.85,2.85,0,0,0,0,5.7h9.13A2.84,2.84,0,0,0,19.4,11.58Z"/></svg></a> 1.13.5    </footer>
+</aside>
+    <main class="relative max-w-full col-start-1 row-start-2 col-span-full md:col-start-2 md:col-span-1">
+        <header class="z-40 flex flex-col items-start justify-center px-4 border-b bg-elevated md:px-12 sticky-header-outer border-subtle">
+            <div class="flex flex-col justify-end w-full -mt-4 sticky-header-inner bg-elevated">
+                <nav aria-label="breadcrumb" class="text-xs items-center flex"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin">Home</a></li><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin/podcasts">podcasts</a></li><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin/podcasts/2">@lonedev</a></li><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes">episodes</a></li><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/9">Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5</a></li><li class="breadcrumb-item active" aria-current="page">edit</li></ol></nav>                <div class="flex justify-between py-1">
+                    <div class="flex flex-wrap items-center truncate">
+                                                    <h1 class="truncate relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-3xl">Edit</h1>
+                                                                </div>
+                    <div class="flex items-center flex-shrink-0 gap-x-2">    <button class="gap-x-2 flex-shrink-0 inline-flex items-center justify-center font-semibold rounded-full focus:ring-accent px-3 py-2 text-sm leading-5 shadow-sm text-accent-contrast bg-accent-base hover:bg-accent-hover "  type="submit" form="episode-edit-form">Save episode</button>
+</div>
+                </div>
+            </div>
+                    </header>
+                        <div class="px-2 py-8 mx-auto md:px-12">
+            
+
+
+
+            
+<form id="episode-edit-form" action="/cp-admin/podcasts/2/episodes/9/edit" method="POST" enctype="multipart/form-data" class="flex flex-col w-full max-w-xl mt-6 gap-y-8">
+<input type="hidden" name="csrf_test_name" value="99b7aa34753fbe7886cbee26e6ac844f439ef4f051d867b8b1a959fcf4944237">
+
+    <fieldset class="w-full p-8 bg-elevated border-3 flex flex-col items-start border-subtle rounded-xl ">
+            <legend class="float-left relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-xl">Episode info</legend>
+        
+        <div class="flex flex-col w-0 min-w-full gap-4 py-4">
+
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="audio_file">Audio file<small class="ml-1 font-normal lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="Choose an .mp3 or .m4a audio file." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+            <small id="audio_fileHelp" class="text-skin-muted ">Size limit: 512MiB.</small>
+        <div class="w-full mt-1">
+            <input type="file" name="audio_file" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  file:px-3 file:py-2 file:h-[40px] file:font-semibold file:text-skin-muted file:text-sm file:rounded-none file:border-none file:bg-highlight file:cursor-pointer bg-elevated" accept=".mp3,.m4a" data-max-size="536870912" data-max-size-error="Your file size is too big! Max size is 512MiB. Increase the `memory_limit`, `upload_max_filesize` and `post_max_size` values in your php configuration file then restart your web server to upload your file." id="audio_file" aria-describedby="audio_fileHelp">
+
+        </div>
+    </div>
+
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="cover">Episode cover<small class="ml-1 font-normal lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="If you do not set a cover, the podcast cover will be used instead." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+            <small id="coverHelp" class="text-skin-muted ">Cover must be squared and at least 1400px wide and tall.</small>
+        <div class="w-full mt-1">
+            <input type="file" name="cover" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  file:px-3 file:py-2 file:h-[40px] file:font-semibold file:text-skin-muted file:text-sm file:rounded-none file:border-none file:bg-highlight file:cursor-pointer bg-elevated" accept=".jpg,.jpeg,.png" id="cover" aria-describedby="coverHelp">
+
+        </div>
+    </div>
+
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="title">Title<span data-tooltip="bottom" tabindex="0" title="Should contain a clear and concise episode name. Do not specify the episode or season numbers here." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+        
+        <div class="w-full mt-1">
+            <input type="text" name="title" value="Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  px-3 py-2 bg-elevated" id="title">
+
+        </div>
+    </div>
+
+<div>
+        <label class="text-sm font-semibold "  for="slug">Permalink</label>
+    <permalink-edit class="inline-flex items-center w-full text-xs" edit-label="Edit" copy-label="Copy" copied-label="Copied!" permalink-base="https://indypod.brets.app/@lonedev/episodes">
+        <span slot="domain">…/lonedev/</span>
+        <input type="text" name="slug" value="thanksgiving-update-and-thoughts-on-nondualism-ep-5" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent flex-1 text-xs px-3 py-2 bg-elevated" data-slugify="slug" slot="slug-input" required="required" id="slug">
+
+    </permalink-edit>
+</div>
+
+<div class="flex flex-col gap-x-2 gap-y-4 md:flex-row">
+        <div class="flex flex-col flex-1 w-full">
+            <label class="text-sm font-semibold -mb-1"  for="season_number">Season<small class="ml-1 font-normal lowercase">(Optional)</small></label>
+        
+        <div class="w-full mt-1">
+            <input type="number" name="season_number" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  px-3 py-2 bg-elevated" id="season_number">
+
+        </div>
+    </div>
+        <div class="flex flex-col flex-1 w-full">
+            <label class="text-sm font-semibold -mb-1"  for="episode_number">Episode<small class="ml-1 font-normal lowercase">(Optional)</small></label>
+        
+        <div class="w-full mt-1">
+            <input type="number" name="episode_number" value="5" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  px-3 py-2 bg-elevated" id="episode_number">
+
+        </div>
+    </div>
+</div>
+
+<fieldset class="flex gap-1">
+<legend>Type</legend>
+    <div class="">
+        <input type="radio" name="type" value="full" checked="checked" id="full" class="form-radio-btn bg-elevated">
+
+        <label for="full">Full<span data-tooltip="bottom" tabindex="0" title="Complete content (the episode)" class="inline-block align-middle opacity-75 focus:ring-accent ml-1 text-base"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+    </div>
+    <div class="">
+        <input type="radio" name="type" value="trailer" id="trailer" class="form-radio-btn bg-elevated">
+
+        <label for="trailer">Trailer<span data-tooltip="bottom" tabindex="0" title="Short, promotional piece of content that represents a preview of the current show" class="inline-block align-middle opacity-75 focus:ring-accent ml-1 text-base"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+    </div>    
+    <div class="">
+        <input type="radio" name="type" value="bonus" id="bonus" class="form-radio-btn bg-elevated">
+
+        <label for="bonus">Bonus<span data-tooltip="bottom" tabindex="0" title="Extra content for the show (for example, behind the scenes info or interviews with the cast) or cross-promotional content for another show" class="inline-block align-middle opacity-75 focus:ring-accent ml-1 text-base"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+    </div>
+</fieldset>
+
+<fieldset class="flex gap-1">
+<legend>
+    Parental advisory<span data-tooltip="bottom" tabindex="0" title="Does the episode contain explicit content?" class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></legend>
+    <div class="">
+        <input type="radio" name="parental_advisory" value="undefined" checked="checked" id="undefined" class="form-radio-btn bg-elevated">
+
+        <label for="undefined">undefined</label>
+    </div>
+    <div class="">
+        <input type="radio" name="parental_advisory" value="clean" id="clean" class="form-radio-btn bg-elevated">
+
+        <label for="clean">Clean</label>
+    </div>    
+    <div class="">
+        <input type="radio" name="parental_advisory" value="explicit" id="explicit" class="form-radio-btn bg-elevated">
+
+        <label for="explicit">Explicit</label>
+    </div>
+</fieldset>
+
+</div>
+    </fieldset>
+
+    <fieldset class="w-full p-8 bg-elevated border-3 flex flex-col items-start border-subtle rounded-xl ">
+            <legend class="float-left relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-xl">Show notes</legend>
+        <p class="text-sm text-skin-muted">Up to 4000 characters, be clear and concise. Show notes help potential listeners in finding the episode.</p>
+        <div class="flex flex-col w-0 min-w-full gap-4 py-4">
+
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="description">Description</label>
+        
+        <div class="w-full mt-1">
+                <div class="w-full flex flex-col bg-elevated border-3 border-contrast rounded-lg overflow-hidden focus-within:ring-accent ">
+        <header class="px-2">
+            <div class="sticky top-0 z-20 flex flex-wrap justify-between border-b border-gray-300 bg-elevated">
+                <markdown-write-preview for="description" class="relative inline-flex h-8">
+                    <button type="button" slot="write" class="px-2 font-semibold focus:ring-inset focus:ring-accent">Write</button>
+                    <button type="button" slot="preview" class="px-2 font-semibold focus:ring-inset focus:ring-accent">Preview</button>
+                </markdown-write-preview>
+                <markdown-toolbar for="description" class="flex gap-4 px-2 py-1"><div class="inline-flex text-2xl gap-x-1"><md-bold class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M8 11h4.5a2.5 2.5 0 0 0 0-5H8zm10 4.5a4.5 4.5 0 0 1-4.5 4.5H6V4h6.5a4.5 4.5 0 0 1 3.256 7.606A4.5 4.5 0 0 1 18 15.5M8 13v5h5.5a2.5 2.5 0 0 0 0-5z"/></svg></md-bold><md-italic class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M15 20H7v-2h2.927l2.116-12H9V4h8v2h-2.927l-2.116 12H15z"/></svg></md-italic></div><div class="inline-flex text-2xl gap-x-1"><md-unordered-list class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M8 4h13v2H8zM4.5 6.5a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3m0 7a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3m0 6.9a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3M8 11h13v2H8zm0 7h13v2H8z"/></svg></md-unordered-list><md-ordered-list  class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M5.75 3.5H4.717l-1.467.393v1.553l1-.268V8.5H3V10h4V8.5H5.75zM10 4h11v2H10zm0 7h11v2H10zm0 7h11v2H10zm-7.125-2.375a2.125 2.125 0 1 1 3.812 1.292l-.004.006L5.316 18.5H7V20H3v-1.121l2.472-2.844a.625.625 0 1 0-1.094-.466l-.013.306h-1.49z"/></svg></md-ordered-list ></div><div class="inline-flex text-2xl gap-x-1"><md-link class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M18.364 15.536L16.95 14.12l1.414-1.414a5 5 0 0 0-7.071-7.071L9.878 7.05L8.464 5.636l1.414-1.414a7 7 0 0 1 9.9 9.9zm-2.829 2.828l-1.414 1.414a7 7 0 0 1-9.9-9.9l1.415-1.414L7.05 9.88l-1.414 1.414a5 5 0 0 0 7.07 7.071l1.415-1.414zm-.707-10.607l1.415 1.415l-7.072 7.07l-1.414-1.414z"/></svg></md-link><md-image class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M21 15v3h3v2h-3v3h-2v-3h-3v-2h3v-3zm.008-12c.548 0 .992.445.992.993v9.349A6 6 0 0 0 20 13V5H4l.001 14l9.292-9.293a1 1 0 0 1 1.32-.084l.094.085l3.545 3.55a6.003 6.003 0 0 0-3.91 7.743L2.992 21A.993.993 0 0 1 2 20.007V3.993A1 1 0 0 1 2.992 3zM8 7a2 2 0 1 1 0 4a2 2 0 0 1 0-4"/></svg></md-image></div></markdown-toolbar>
+            </div>
+        </header>
+        <div class="relative">
+            <textarea name="description" cols="40" rows="6" class="bg-elevated border-none focus:border-none focus:outline-none focus:ring-0 w-full h-full" disallowList="header,quote" id="description">Thanksgiving update + free associating about Nondualism.</textarea>
+
+            <markdown-preview for="description" class="absolute top-0 left-0 hidden w-full h-full max-w-full px-3 py-2 overflow-y-auto prose bg-base" showClass="bg-elevated" />
+        </div>
+        <footer class="flex px-2 py-1 border-t bg-base">
+            <a href="https://commonmark.org/help/" class="inline-flex items-center text-xs font-semibold text-skin-muted hover:text-skin-base" target="_blank" rel="noopener noreferrer"><svg class="mr-1 text-lg opacity-40" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3h18a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m4 12.5v-4l2 2l2-2v4h2v-7h-2l-2 2l-2-2H5v7zm11-3v-4h-2v4h-2l3 3l3-3z"/></svg>Powered by markdown</a>
+        </footer>
+    </div>
+        </div>
+    </div>
+
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="description_footer">Description footer<small class="ml-1 font-normal lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="This text is added at the end of each episode description, it is a good place to input your social links for example." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+        
+        <div class="w-full mt-1">
+                <div class="w-full flex flex-col bg-elevated border-3 border-contrast rounded-lg overflow-hidden focus-within:ring-accent ">
+        <header class="px-2">
+            <div class="sticky top-0 z-20 flex flex-wrap justify-between border-b border-gray-300 bg-elevated">
+                <markdown-write-preview for="description_footer" class="relative inline-flex h-8">
+                    <button type="button" slot="write" class="px-2 font-semibold focus:ring-inset focus:ring-accent">Write</button>
+                    <button type="button" slot="preview" class="px-2 font-semibold focus:ring-inset focus:ring-accent">Preview</button>
+                </markdown-write-preview>
+                <markdown-toolbar for="description_footer" class="flex gap-4 px-2 py-1"><div class="inline-flex text-2xl gap-x-1"><md-bold class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M8 11h4.5a2.5 2.5 0 0 0 0-5H8zm10 4.5a4.5 4.5 0 0 1-4.5 4.5H6V4h6.5a4.5 4.5 0 0 1 3.256 7.606A4.5 4.5 0 0 1 18 15.5M8 13v5h5.5a2.5 2.5 0 0 0 0-5z"/></svg></md-bold><md-italic class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M15 20H7v-2h2.927l2.116-12H9V4h8v2h-2.927l-2.116 12H15z"/></svg></md-italic></div><div class="inline-flex text-2xl gap-x-1"><md-unordered-list class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M8 4h13v2H8zM4.5 6.5a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3m0 7a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3m0 6.9a1.5 1.5 0 1 1 0-3a1.5 1.5 0 0 1 0 3M8 11h13v2H8zm0 7h13v2H8z"/></svg></md-unordered-list><md-ordered-list  class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M5.75 3.5H4.717l-1.467.393v1.553l1-.268V8.5H3V10h4V8.5H5.75zM10 4h11v2H10zm0 7h11v2H10zm0 7h11v2H10zm-7.125-2.375a2.125 2.125 0 1 1 3.812 1.292l-.004.006L5.316 18.5H7V20H3v-1.121l2.472-2.844a.625.625 0 1 0-1.094-.466l-.013.306h-1.49z"/></svg></md-ordered-list ></div><div class="inline-flex text-2xl gap-x-1"><md-link class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M18.364 15.536L16.95 14.12l1.414-1.414a5 5 0 0 0-7.071-7.071L9.878 7.05L8.464 5.636l1.414-1.414a7 7 0 0 1 9.9 9.9zm-2.829 2.828l-1.414 1.414a7 7 0 0 1-9.9-9.9l1.415-1.414L7.05 9.88l-1.414 1.414a5 5 0 0 0 7.07 7.071l1.415-1.414zm-.707-10.607l1.415 1.415l-7.072 7.07l-1.414-1.414z"/></svg></md-link><md-image class="opacity-50 hover:opacity-100 focus:ring-accent focus:opacity-100"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M21 15v3h3v2h-3v3h-2v-3h-3v-2h3v-3zm.008-12c.548 0 .992.445.992.993v9.349A6 6 0 0 0 20 13V5H4l.001 14l9.292-9.293a1 1 0 0 1 1.32-.084l.094.085l3.545 3.55a6.003 6.003 0 0 0-3.91 7.743L2.992 21A.993.993 0 0 1 2 20.007V3.993A1 1 0 0 1 2.992 3zM8 7a2 2 0 1 1 0 4a2 2 0 0 1 0-4"/></svg></md-image></div></markdown-toolbar>
+            </div>
+        </header>
+        <div class="relative">
+            <textarea name="description_footer" cols="40" rows="6" class="bg-elevated border-none focus:border-none focus:outline-none focus:ring-0 w-full h-full" disallowList="header,quote" id="description_footer"></textarea>
+
+            <markdown-preview for="description_footer" class="absolute top-0 left-0 hidden w-full h-full max-w-full px-3 py-2 overflow-y-auto prose bg-base" showClass="bg-elevated" />
+        </div>
+        <footer class="flex px-2 py-1 border-t bg-base">
+            <a href="https://commonmark.org/help/" class="inline-flex items-center text-xs font-semibold text-skin-muted hover:text-skin-base" target="_blank" rel="noopener noreferrer"><svg class="mr-1 text-lg opacity-40" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3h18a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1m4 12.5v-4l2 2l2-2v4h2v-7h-2l-2 2l-2-2H5v7zm11-3v-4h-2v4h-2l3 3l3-3z"/></svg>Powered by markdown</a>
+        </footer>
+    </div>
+        </div>
+    </div>
+
+</div>
+    </fieldset>
+
+    <fieldset class="w-full p-8 bg-elevated border-3 flex flex-col items-start border-subtle rounded-xl ">
+            <legend class="float-left relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-xl">Premium</legend>
+        
+        <div class="flex flex-col w-0 min-w-full gap-4 py-4">
+        <label class="relative inline-flex items-center mt-2">
+        <input type="checkbox" name="premium" value="yes" slot="
+        Episode must be accessible to premium subscribers only" id="premium" class="form-switch">
+
+        <span class="form-switch-slider"></span>
+        <span class="ml-2">
+        Episode must be accessible to premium subscribers only</span>
+    </label>
+</div>
+    </fieldset>
+
+    <fieldset class="w-full p-8 bg-elevated border-3 flex flex-col items-start border-subtle rounded-xl ">
+            <legend class="float-left relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-xl">Location</legend>
+        <p class="text-sm text-skin-muted">What place is this episode about?</p>
+        <div class="flex flex-col w-0 min-w-full gap-4 py-4">
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="location_name">Location name or address<small class="ml-1 font-normal lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="This can be a real or fictional location" class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+        
+        <div class="w-full mt-1">
+            <input type="text" name="location_name" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  px-3 py-2 bg-elevated" id="location_name">
+
+        </div>
+    </div>
+</div>
+    </fieldset>
+
+    <fieldset class="w-full p-8 bg-elevated border-3 flex flex-col items-start border-subtle rounded-xl ">
+            <legend class="float-left relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-xl">Additional files</legend>
+        
+        <div class="flex flex-col w-0 min-w-full gap-4 py-4">
+
+<fieldset class="flex flex-col">
+<legend>Transcript (subtitles / closed captions)<small class="ml-1 lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="Only .srt or .vtt are allowed." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></legend>
+<div class="form-input-tabs">
+    <input type="radio" name="transcript-choice" id="transcript-file-upload-choice" aria-controls="transcript-file-upload-choice" value="upload-file" checked />
+    <label for="transcript-file-upload-choice">Upload a file</label>
+
+    <input type="radio" name="transcript-choice" id="transcript-file-remote-url-choice" aria-controls="transcript-file-remote-url-choice" value="remote-url"  />
+    <label for="transcript-file-remote-url-choice">Remote URL</label>
+
+    <div class="py-2 tab-panels">
+        <section id="transcript-file-upload" class="flex items-center tab-panel">
+                            <label class="text-sm font-semibold sr-only"  for="transcript_file">Transcript file (.srt or .vtt)<small class="ml-1 font-normal lowercase">(Optional)</small></label>
+            <input type="file" name="transcript_file" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent w-full file:px-3 file:py-2 file:h-[40px] file:font-semibold file:text-skin-muted file:text-sm file:rounded-none file:border-none file:bg-highlight file:cursor-pointer bg-elevated" accept=".srt,.vtt" id="transcript_file">
+
+        </section>
+        <section id="transcript-file-remote-url" class="tab-panel">
+                <label class="text-sm font-semibold sr-only"  for="transcript_remote_url">Remote url for transcript<small class="ml-1 font-normal lowercase">(Optional)</small></label>
+            <input type="text" name="transcript_remote_url" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent w-full px-3 py-2 bg-elevated" placeholder="https://…" id="transcript_remote_url">
+
+        </section>
+    </div>
+</div>
+</fieldset>
+
+
+<fieldset class="flex flex-col">
+<legend>Chapters<small class="ml-1 lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="File must be in JSON Chapters format." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></legend>
+<div class="form-input-tabs">
+    <input type="radio" name="chapters-choice" id="chapters-file-upload-choice" aria-controls="chapters-file-upload-choice" value="upload-file" checked />
+    <label for="chapters-file-upload-choice">Upload a file</label>
+
+    <input type="radio" name="chapters-choice" id="chapters-file-remote-url-choice" aria-controls="chapters-file-remote-url-choice" value="remote-url"  />
+    <label for="chapters-file-remote-url-choice">Remote URL</label>
+
+    <div class="py-2 tab-panels">
+        <section id="chapters-file-upload" class="flex items-center tab-panel">
+                            <label class="text-sm font-semibold sr-only"  for="chapters_file">Chapters file<small class="ml-1 font-normal lowercase">(Optional)</small></label>
+            <input type="file" name="chapters_file" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent w-full file:px-3 file:py-2 file:h-[40px] file:font-semibold file:text-skin-muted file:text-sm file:rounded-none file:border-none file:bg-highlight file:cursor-pointer bg-elevated" accept=".json" id="chapters_file">
+
+        </section>
+        <section id="chapters-file-remote-url" class="tab-panel">
+                <label class="text-sm font-semibold sr-only"  for="chapters_remote_url">Remote url for chapters file<small class="ml-1 font-normal lowercase">(Optional)</small></label>
+            <input type="text" name="chapters_remote_url" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent w-full px-3 py-2 bg-elevated" placeholder="https://…" id="chapters_remote_url">
+
+        </section>
+    </div>
+</div>
+</fieldset>
+</div>
+    </fieldset>
+
+    <fieldset class="w-full p-8 bg-elevated border-3 flex flex-col items-start border-subtle rounded-xl ">
+            <legend class="float-left relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-xl">Advanced Parameters</legend>
+        <p class="text-sm text-skin-muted">If you need RSS tags that Castopod does not handle, set them here.</p>
+        <div class="flex flex-col w-0 min-w-full gap-4 py-4">
+    <div class="flex flex-col ">
+            <label class="text-sm font-semibold -mb-1"  for="custom_rss">Custom RSS tags for the episode<small class="ml-1 font-normal lowercase">(Optional)</small><span data-tooltip="bottom" tabindex="0" title="This will be injected within the ❬item❭ tag." class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></label>
+        
+        <div class="w-full mt-1">
+                <xml-editor><textarea name="custom_rss" cols="40" rows="5" class="textarea" content="" id="custom_rss" slot="textarea"></textarea>
+</time-ago>
+        </div>
+    </div>
+
+    <label class="relative inline-flex items-center ">
+        <input type="checkbox" name="block" value="yes" id="block" hint="The episode show or hide status: toggling this on prevents the episode from appearing in Apple Podcasts, Google Podcasts, and any third party apps that pull shows from these directories. (Not guaranteed)" slot="Episode should be hidden from public catalogues" class="form-switch">
+
+        <span class="form-switch-slider"></span>
+        <span class="ml-2">Episode should be hidden from public catalogues<span data-tooltip="bottom" tabindex="0" title="The episode show or hide status: toggling this on prevents the episode from appearing in Apple Podcasts, Google Podcasts, and any third party apps that pull shows from these directories. (Not guaranteed)" class="inline-block align-middle opacity-75 focus:ring-accent ml-1"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10m-1-7v2h2v-2zm2-1.645A3.502 3.502 0 0 0 12 6.5a3.5 3.5 0 0 0-3.433 2.813l1.962.393A1.5 1.5 0 1 1 12 11.5a1 1 0 0 0-1 1V14h2z"/></svg></span></span>
+    </label>
+
+</div>
+    </fieldset>
+
+</form>
+
+            <button class="gap-x-2 flex-shrink-0 inline-flex items-center justify-center font-semibold rounded-full focus:ring-accent px-3 py-2 text-sm leading-5 shadow-sm text-black bg-gray-300 cursor-not-allowed mt-8"  type="button" data-tooltip="right" title="You must unpublish the episode before deleting it."><svg class="opacity-75 text-lg" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span>Delete</span></button>
+
+
+        </div>
+    </main>
+</body>

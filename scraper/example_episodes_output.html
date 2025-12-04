@@ -1,0 +1,359 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="robots" content="noindex">
+
+    <title>All podcast episodes | Castopod Admin</title>
+    <meta name="description" content="Castopod is an open-source hosting platform made for podcasters who want engage and interact with their audience."/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="icon" type="image/x-icon" href="https://indypod.brets.app/favicon.ico" />
+    <link rel="apple-touch-icon" href="https://indypod.brets.app/icon-180.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    <link rel='stylesheet' type='text/css' href='/themes/colors' />
+        <link rel="stylesheet" href="/assets/styles/index-JGduQic7.css"/>        <link rel="stylesheet" href="/assets/admin-BXldMZ2n.css"/>    <script type="module" src="/assets/Time-SYju5CqW.js"></script>    <script type="module" src="/assets/state-COBY3Q2G.js"></script>    <script type="module" src="/assets/Dropdown-B4a9t7Zb.js"></script>    <script type="module" src="/assets/clipboard-copy-element-define-lgq8pHU4.js"></script>    <script type="module" src="/assets/Tooltip-Bw8f6a7T.js"></script>    <script type="module" src="/assets/_commonjsHelpers-CE1G-McA.js"></script>    <script type="module" src="/assets/admin.ts-DDRH9QzB.js"></script>        <link rel="stylesheet" href="/assets/light-JeDKRO0_.css"/>    <script type="module" src="/assets/light-Ceo5mlV8.js"></script>    <script type="module" src="/assets/play-episode-button-BmILO9OW.js"></script>    <script type="module" src="/assets/state-COBY3Q2G.js"></script>    <script type="module" src="/assets/admin-audio-player.ts-CUdXVEMV.js"></script></head>
+
+<body class="relative grid items-start min-h-screen bg-base grid-cols-admin grid-rows-admin">
+    
+<header class="sticky top-0 z-[60] flex items-center h-10 text-white border-b col-span-full bg-navigation border-navigation">
+    <button type="button"
+        data-sidebar-toggler="toggler"
+        class="h-full pr-1 text-xl md:hidden focus:ring-accent focus:ring-inset" aria-label="Toggle sidebar"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 4h18v2H3zm0 7h12v2H3zm0 7h18v2H3z"/></svg></button>
+    <div class="inline-flex items-center h-full">
+        <a href="/cp-admin" class="inline-flex items-center h-full px-2 border-r border-navigation focus:ring-inset focus:ring-accent">
+            <svg class="mr-2" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M7.828 11H20v2H7.828l5.364 5.364l-1.414 1.414L4 12l7.778-7.778l1.414 1.414z"/></svg><svg class="h-6" viewBox="0 0 59 40"><path fill="#009486" d="M52.801 38.23h-8.853s-.93-1.975-1.306-2.671c-.378-.697-1.278-.668-1.278-.668H17.33s-.871-.116-1.307.668c-.464.784-1.335 2.67-1.335 2.67H5.98c-2.003 0-3.658-1.625-3.658-3.628V5.893c0-2.003 1.626-3.658 3.629-3.658h46.821c2.003 0 3.658 1.626 3.658 3.629v28.708c.029 2.003-1.626 3.657-3.629 3.657Z"/><path fill="#E7F9E4" d="M17.01 10.014h24.703c4.267-.028 7.721 3.426 7.692 7.722 0 4.238-3.454 7.692-7.692 7.692H17.01c-4.238 0-7.692-3.454-7.692-7.692 0-4.238 3.454-7.722 7.692-7.722Z"/><path fill="#009486" d="M39.768 14.804a3.773 3.773 0 0 0-3.774 3.777c0 .861.298 1.656.795 2.319 0 0 1.29-.96 3.111-.96 1.357 0 2.946.827 2.946.827.43-.63.695-1.358.695-2.186a3.773 3.773 0 0 0-3.773-3.777Zm-20.9 0a3.773 3.773 0 0 0-3.774 3.777c0 .828.265 1.557.695 2.186 0 0 1.59-.828 2.946-.828 1.821 0 3.112.96 3.112.96a3.707 3.707 0 0 0 .794-2.318 3.773 3.773 0 0 0-3.773-3.777Z"/></svg>        </a>
+        <a href="/" class="inline-flex items-center h-full px-2 text-sm font-semibold sm:px-6 hover:underline focus:ring-inset focus:ring-accent" title="Go to website">
+                <span class="hidden sm:block">Go to website</span>
+                <svg class="sm:ml-1 text-xl sm:text-base sm:opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>        </a>
+    </div>
+    <div class="inline-flex items-center h-full ml-auto">
+        <button type="button" class="relative h-full px-2 focus:ring-accent focus:ring-inset" id="notifications-dropdown" data-dropdown="button" data-dropdown-target="notifications-dropdown-menu" aria-haspopup="true" aria-expanded="false" title="Notifications" data-tooltip="bottom">
+            <svg class="text-2xl opacity-80" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M22 20H2v-2h1v-6.969C3 6.043 7.03 2 12 2s9 4.043 9 9.031V18h1zM9.5 21h5a2.5 2.5 0 0 1-5 0"/></svg>                    </button>
+                    <nav id="notifications-dropdown-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="notifications-dropdown"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="0"><span class="px-4 my-2 text-xs font-semibold tracking-wider uppercase text-skin-muted">Notifications</span><a href="https://indypod.brets.app/cp-admin/podcasts/2/notifications" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">    <div class="inline-flex items-center flex-1 text-sm align-middle">
+        <div class="relative">
+            <img src="https://indypod.brets.app/media/podcasts/lonedev/cover_tiny.webp" class="w-6 h-6 mr-2 rounded-full" loading="lazy" />
+            <span class="absolute top-0 right-1 w-2.5 h-2.5 bg-red-500 rounded-full border border-background-elevated hidden"></span>
+        </div>
+        <span class="max-w-xs truncate">The Lone Dev SemiDaily </span>
+    </div></a></nav>
+
+        <button
+            type="button"
+            class="inline-flex items-center h-full px-3 text-sm font-semibold focus:ring-inset focus:ring-accent gap-x-2"
+            id="my-account-dropdown"
+            data-dropdown="button"
+            data-dropdown-target="my-account-dropdown-menu"
+            aria-haspopup="true"
+            aria-expanded="false"><div class="relative mr-1">
+                <svg class="text-3xl opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12S6.48 2 12 2M6.023 15.416C7.491 17.606 9.695 19 12.16 19s4.669-1.393 6.136-3.584A8.97 8.97 0 0 0 12.16 13a8.97 8.97 0 0 0-6.137 2.416M12 11a3 3 0 1 0 0-6a3 3 0 0 0 0 6"/></svg>                <img src="https://indypod.brets.app/media/podcasts/lonedev/cover_federation.png" class="absolute bottom-0 w-4 h-4 border rounded-full -right-1 border-navigation-bg" loading="lazy" />            </div>
+            <span class="hidden sm:block">spiralhead</span>
+            <svg class="ml-auto text-2xl" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m12 14l-4-4h8z"/></svg></button>
+    </div>
+            <nav id="my-account-dropdown-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="my-account-dropdown"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="0">    <nav class="flex flex-col py-2 whitespace-nowrap">
+        <span class="px-4 mb-2 text-xs font-semibold tracking-wider uppercase text-skin-muted">Choose how to interact</span>
+        <form action="/cp-admin/interact-as-actor" method="POST" class="flex flex-col">
+            <input type="hidden" name="csrf_test_name" value="8cd7a1c1e570a409008f810f77fdb6dc56feff05c1977dc937ed36d565c570a4">
+                <button class="inline-flex items-center w-full px-4 py-1 hover:bg-highlight" id="interact-as-actor-2" name="actor_id" value="2">
+        <div class="inline-flex items-center flex-1 text-sm"><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_tiny.webp" class="w-6 h-6 mr-2 rounded-full" loading="lazy" /><span class="max-w-xs truncate">The Lone Dev SemiDaily </span><svg class="ml-2 bg-accent-base text-accent-contrast rounded-full" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m10 15.17l9.192-9.191l1.414 1.414L10 17.999l-6.364-6.364l1.414-1.414z"/></svg></div>
+    </button>
+        </form>
+    </nav><hr class="my-2 border border-subtle"><a href="https://indypod.brets.app/cp-admin/my-account" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">My account</a><a href="https://indypod.brets.app/cp-admin/my-account/change-password" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Change password</a><hr class="my-2 border border-subtle"><a href="https://indypod.brets.app/cp-auth/logout" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Logout</a></nav>
+</header>    
+<div data-sidebar-toggler="backdrop" role="button" tabIndex="0" aria-label="Close" class="fixed z-50 hidden w-full h-full bg-gray-800/75 md:hidden"></div>
+<aside data-sidebar-toggler="sidebar" data-toggle-class="-translate-x-full" data-hide-class="-translate-x-full" class="h-full max-h-[calc(100vh-40px)] sticky z-50 flex flex-col row-start-2 col-start-1 text-white transition duration-200 ease-in-out transform -translate-x-full border-r top-10 border-navigation bg-navigation md:translate-x-0">
+            
+<div class="flex gap-2 px-2 py-2 border-b border-navigation">
+    <div class="relative">
+                <img
+        src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp"
+        alt="The Lone Dev SemiDaily "
+        class="object-cover w-20 h-20 rounded aspect-square"
+        loading="lazy"
+        />
+    </div>
+    <div class="flex flex-col gap-4">
+        <div class="flex flex-col items-start flex-1 w-48">
+            <span class="w-full font-semibold truncate" title="The Lone Dev SemiDaily ">The Lone Dev SemiDaily </span>
+            <a href="/@lonedev" class="inline-flex items-center text-sm hover:underline focus:ring-accent"
+            data-tooltip="bottom" title="Go to podcast page">@lonedev            <svg class="ml-1 opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>            </a>
+        </div>
+        <div class="flex flex-col items-start gap-1">
+            <a href="https://indypod.brets.app/@lonedev/feed.xml" class="inline-flex items-center text-xs gap-x-1 focus:ring-accent group hover:underline" target="_blank" rel="noopener noreferrer" data-tooltip="bottom" title="RSS feed">
+                <svg class="text-xl text-orange-400 inline-flex items-center justify-center rounded" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 3c9.941 0 18 8.059 18 18h-3c0-8.284-6.716-15-15-15zm0 7c6.075 0 11 4.925 11 11h-3a8 8 0 0 0-8-8zm0 7a4 4 0 0 1 4 4H3z"/></svg>RSS Feed<svg class="text-sm opacity-60" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M10 6v2H5v11h11v-5h2v6a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm11-3v9l-3.794-3.793l-5.999 6l-1.414-1.414l5.999-6L12 3z"/></svg>            </a>
+                    </div>
+    </div>
+</div>
+
+<nav class="flex flex-col flex-1 py-4 overflow-y-auto">
+        <details  class=" [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M3 12a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1zm0 8a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1zm10 0a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-6a1 1 0 0 0-1 1zm1-17a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1z"/></svg>            Podcast dashboard                        </div>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2">Home</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/edit">Edit podcast</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/persons">Manage persons</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/imports">Podcast imports</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/sync-feeds">Sync feeds</a>
+                            </li>
+                    </ul>
+    </details>
+        <details open="open" class="bg-navigation-active [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M10.622 8.415a.4.4 0 0 0-.622.332v6.506a.4.4 0 0 0 .622.332l4.879-3.252a.4.4 0 0 0 0-.666z"/></svg>            Episodes                            <a href="/cp-admin/podcasts/2/episodes" class="px-2 ml-2 text-xs font-normal rounded-full focus:ring-accent bg-navigation">7</a>
+                            </div>
+                            <a href="/cp-admin/podcasts/2/episodes/new" class="p-2 rounded-full shadow bg-accent-base focus:ring-accent" title="New episode" data-tooltip="bottom">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z"/></svg>                </a>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent before:opacity-100 font-semibold inline-flex items-center" href="/cp-admin/podcasts/2/episodes">All episodes</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/episodes/new">New episode</a>
+                            </li>
+                    </ul>
+    </details>
+        <details  class=" [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3v16h16v2H3V3zm14.94 2.94l2.12 2.12L16 14.122l-3-3l-3.94 3.94l-2.12-2.122L13 6.88l3 3z"/></svg>            Analytics                        </div>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics">Audience overview</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics/unique-listeners">Unique listeners</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics/listening-time">Listening time</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics/players">Players</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics/locations">Locations</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics/time-periods">Time periods</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/analytics/webpages">Web pages visits</a>
+                            </li>
+                    </ul>
+    </details>
+        <details  class=" [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m4.929 2.929l1.414 1.414A7.98 7.98 0 0 0 4 10c0 2.21.895 4.21 2.343 5.657L4.93 17.07A9.97 9.97 0 0 1 2 10a9.97 9.97 0 0 1 2.929-7.071m14.142 0A9.97 9.97 0 0 1 22 10a9.97 9.97 0 0 1-2.929 7.071l-1.414-1.414A7.98 7.98 0 0 0 20 10c0-2.21-.895-4.21-2.343-5.657zM7.757 5.757l1.415 1.415A4 4 0 0 0 8 10c0 1.105.448 2.105 1.172 2.829l-1.415 1.414A5.98 5.98 0 0 1 6 10c0-1.657.672-3.157 1.757-4.243m8.486 0A5.98 5.98 0 0 1 18 10a5.98 5.98 0 0 1-1.757 4.243l-1.415-1.415A4 4 0 0 0 16 10a4 4 0 0 0-1.172-2.828zM12 12a2 2 0 1 1 0-4a2 2 0 0 1 0 4m0 2c.58 0 1.077.413 1.184.983L14.5 22h-5l1.316-7.017c.107-.57.604-.983 1.184-.983"/></svg>            Broadcast                        </div>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/platforms">Podcasting apps</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/platforms/social">Social networks</a>
+                            </li>
+                    </ul>
+    </details>
+        <details  class=" [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12.005 22.003c-5.523 0-10-4.477-10-10s4.477-10 10-10s10 4.477 10 10s-4.477 10-10 10m-3.5-8v2h2.5v2h2v-2h1a2.5 2.5 0 1 0 0-5h-4a.5.5 0 1 1 0-1h5.5v-2h-2.5v-2h-2v2h-1a2.5 2.5 0 1 0 0 5h4a.5.5 0 0 1 0 1z"/></svg>            Monetization                        </div>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/subscriptions">All subscriptions</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/subscriptions/new">Add subscription</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/platforms/funding">Funding links</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/monetization-other">Other</a>
+                            </li>
+                    </ul>
+    </details>
+        <details  class=" [&[open]>summary::after]:rotate-90">
+        <summary class="inline-flex items-center w-full px-4 py-2 font-semibold focus:ring-accent focus:ring-inset after:w-5 after:h-5 after:transition-transform after:content-chevronRightIcon after:ml-2 after:opacity-60 after:text-white">
+            <div class="inline-flex items-center mr-auto">
+            <svg class="opacity-60 text-2xl mr-4" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M2 22a8 8 0 1 1 16 0zm8-9c-3.315 0-6-2.685-6-6s2.685-6 6-6s6 2.685 6 6s-2.685 6-6 6m7.363 2.233A7.505 7.505 0 0 1 22.983 22H20c0-2.61-1-4.986-2.637-6.767m-2.023-2.276A7.98 7.98 0 0 0 18 7a7.96 7.96 0 0 0-1.015-3.903A5 5 0 0 1 21 8a5 5 0 0 1-5.66 4.957"/></svg>            Contributors                            <a href="/cp-admin/podcasts/2/contributors" class="px-2 ml-2 text-xs font-normal rounded-full focus:ring-accent bg-navigation-active">1</a>
+                            </div>
+                            <a href="/cp-admin/podcasts/2/contributors/add" class="p-2 rounded-full shadow bg-accent-base focus:ring-accent" title="Add contributor" data-tooltip="bottom">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z"/></svg>                </a>
+                    </summary>
+        <ul class="flex flex-col pb-4">
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/contributors">All contributors</a>
+                            </li>
+                        <li class="inline-flex">
+                 
+                    <a class="relative w-full py-3 pl-14 pr-2 text-sm hover:opacity-100 before:content-chevronRightIcon before:absolute before:-ml-5 before:opacity-0 before:w-5 before:h-5 hover:bg-navigation-active focus:ring-inset focus:ring-accent hover:before:opacity-60 focus:before:opacity-60" href="/cp-admin/podcasts/2/contributors/add">Add contributor</a>
+                            </li>
+                    </ul>
+    </details>
+    </nav>
+        <footer class="px-2 py-2 mx-auto text-xs text-right">
+        Powered by <a class="inline-flex font-semibold hover:underline focus:ring-accent" href="https://castopod.org/" target="_blank" rel="noreferrer noopener">Castopod<svg class="ml-1 text-lg" fill="currentColor" viewBox="0 0 24 24" width="1em" height="1em"><path fill="none" d="M0,0H24V24H0Z"/><path d="M17.13,11.69a1.28,1.28,0,0,1-.26.8,2.91,2.91,0,0,0-1.09-.3,2.12,2.12,0,0,0-1.15.35,1.36,1.36,0,0,1-.29-.85,1.4,1.4,0,1,1,2.79,0ZM8.26,10.28a1.39,1.39,0,0,0-1.14,2.2,2.84,2.84,0,0,1,1.09-.3,2.12,2.12,0,0,1,1.15.35,1.36,1.36,0,0,0,.29-.85A1.39,1.39,0,0,0,8.26,10.28ZM22,7.19V17.8a1.34,1.34,0,0,1-1.34,1.35H17.17s-.36-.65-.49-.86a.57.57,0,0,0-.45-.19H7.75a.54.54,0,0,0-.46.19c-.17.23-.5.86-.5.86H3.35A1.35,1.35,0,0,1,2,17.81V7.2A1.35,1.35,0,0,1,3.34,5.85H20.65A1.35,1.35,0,0,1,22,7.19Zm-2.6,4.39a2.82,2.82,0,0,0-2.84-2.86H7.43a2.85,2.85,0,0,0,0,5.7h9.13A2.84,2.84,0,0,0,19.4,11.58Z"/></svg></a> 1.13.5    </footer>
+</aside>
+    <main class="relative max-w-full col-start-1 row-start-2 col-span-full md:col-start-2 md:col-span-1">
+        <header class="z-40 flex flex-col items-start justify-center px-4 border-b bg-elevated md:px-12 sticky-header-outer border-subtle">
+            <div class="flex flex-col justify-end w-full -mt-4 sticky-header-inner bg-elevated">
+                <nav aria-label="breadcrumb" class="text-xs items-center flex"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin">Home</a></li><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin/podcasts">podcasts</a></li><li class="breadcrumb-item"><a href="https://indypod.brets.app/cp-admin/podcasts/2">@lonedev</a></li><li class="breadcrumb-item active" aria-current="page">episodes</li></ol></nav>                <div class="flex justify-between py-1">
+                    <div class="flex flex-wrap items-center truncate">
+                                                    <h1 class="truncate relative z-10 font-bold text-heading-foreground font-display before:w-full before:absolute before:h-1/2 before:left-0 before:bottom-0 before:rounded-full before:bg-heading-background before:z-[-10] text-3xl">All podcast episodes</h1>
+                                                                </div>
+                    <div class="flex items-center flex-shrink-0 gap-x-2">    <a class="gap-x-2 flex-shrink-0 inline-flex items-center justify-center font-semibold rounded-full focus:ring-accent px-3 py-2 text-sm leading-5 shadow-sm text-accent-contrast bg-accent-base hover:bg-accent-hover "  href="/cp-admin/podcasts/2/episodes/new"><svg class="opacity-75 text-lg" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z"/></svg><span>Add an episode</span></a>
+</div>
+                </div>
+            </div>
+                    </header>
+                                                        <div class="px-2 py-8 mx-auto md:px-12">
+            
+
+
+
+            
+<div class="flex flex-wrap items-center justify-between">
+    <p class="text-sm italic text-skin-muted">
+        <span class="font-semibold">7 episodes</span><br />
+        Page 1 out of 1    </p>
+    <form class="relative flex">
+        <div class="relative">
+            <input type="text" name="q" value="" class="w-full border-contrast rounded-lg focus:border-contrast border-3 focus:ring-accent focus-within:ring-accent  px-3 py-2 bg-elevated" placeholder="Search for an episode" id="q">
+
+                    </div>
+            <button class="gap-x-2 flex-shrink-0 inline-flex items-center justify-center font-semibold rounded-full focus:ring-accent p-2 text-sm leading-5 shadow-sm border-2 border-accent-base text-accent-base bg-white hover:border-accent-hover hover:text-accent-hover px-3 ml-2 rounded-lg shadow-md"  type="submit" title="Search" data-tooltip="bottom"><svg class="text-xl" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="m18.031 16.617l4.283 4.282l-1.415 1.415l-4.282-4.283A8.96 8.96 0 0 1 11 20c-4.968 0-9-4.032-9-9s4.032-9 9-9s9 4.032 9 9a8.96 8.96 0 0 1-1.969 5.617"/></svg></button>
+    </form>
+</div>
+
+<div class="overflow-x-auto rounded-lg bg-elevated border-3 border-subtle mb-6 mt-4" ><table class="w-full whitespace-nowrap">
+<thead class="text-xs font-semibold text-left uppercase text-skin-muted">
+<tr>
+<th class="px-4 py-2">Episode</th><th class="px-4 py-2">Visibility</th><th class="px-4 py-2">Downloads</th><th class="px-4 py-2">Comments</th><th class="px-4 py-2">Actions</th></tr>
+</thead>
+<tbody>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT664.032S">11:04</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/9"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><abbr class="tracking-wider text-xs font-semibold text-skin-muted !no-underline border px-1 border-gray-500" title="Episode 05" data-tooltip="bottom">Ep. 05</abbr><span class="mr-1 truncate group-hover:underline">Thanksgiving Update &amp; Thoughts on Nondualism | Ep #5</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">Thanksgiving update + free associating about Nondualism.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-25 17:38:29" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-9" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-9-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-9-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-9"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/thanksgiving-update-and-thoughts-on-nondualism-ep-5" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/9/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/9/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/9/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/9/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/9/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT1316.592S">21:56</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Quitting Booze, Progress Report | Ep #4" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/8"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><abbr class="tracking-wider text-xs font-semibold text-skin-muted !no-underline border px-1 border-gray-500" title="Episode 04" data-tooltip="bottom">Ep. 04</abbr><span class="mr-1 truncate group-hover:underline">Quitting Booze, Progress Report | Ep #4</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">I talk about my experiment with quitting booze &amp; the epic stock market head-fake that occurred today.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-21 01:02:56" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-8" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-8-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-8-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-8"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/quitting-booze-progress-report-ep-4" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/8/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/8/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/8/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/8/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/8/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT647.304S">10:47</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Thinking of a Name for The Devil on My Shoulder | Ep #3" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/7"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><abbr class="tracking-wider text-xs font-semibold text-skin-muted !no-underline border px-1 border-gray-500" title="Episode 03" data-tooltip="bottom">Ep. 03</abbr><span class="mr-1 truncate group-hover:underline">Thinking of a Name for The Devil on My Shoulder | Ep #3</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">This was supposed to be the bonus episode but the devil on my shoulder put the kibosh on this morning’s recording.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-20 00:57:59" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-7" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-7-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-7-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-7"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/thinking-of-a-name-for-the-devil-on-my-shoulder-ep-3" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/7/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/7/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/7/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/7/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/7/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT530.016S">8:50</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Development Progress on My Short Term Project | Bonus Episode" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/6"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><span class="mr-1 truncate group-hover:underline">Development Progress on My Short Term Project | Bonus Episode</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">It has been written.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-19 04:16:31" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-6" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-6-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-6-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-6"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/development-progress-on-my-short-term-project-bonus" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/6/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/6/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/6/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/6/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/6/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT564.264S">9:24</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Short Term Project Announcement | EP #2" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/5"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><abbr class="tracking-wider text-xs font-semibold text-skin-muted !no-underline border px-1 border-gray-500" title="Episode 02" data-tooltip="bottom">Ep. 02</abbr><span class="mr-1 truncate group-hover:underline">Short Term Project Announcement | EP #2</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">I talk about what I’ve decided to do for my short term project.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-18 18:09:16" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-5" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-5-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-5-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-5"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/short-term-project-announcement-ep-2" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/5/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/5/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/5/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/5/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/5/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT321.672S">5:21</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Long Term &amp; Short Term Projects | Bonus Episode" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/4"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><span class="mr-1 truncate group-hover:underline">Long Term &amp; Short Term Projects | Bonus Episode</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">I talk about the importance of having both long and short term projects going on at the same time.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-18 04:15:29" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-4" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-4-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-4-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-4"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/long-term-and-short-term-projects-bonus-episode" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/4/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/4/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/4/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/4/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/4/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+<tr class="border-t border-subtle hover:bg-base">
+<td class="px-4 py-2"><div class="flex gap-x-2"><div class="relative flex-shrink-0"><time class="absolute px-1 text-xs font-semibold text-white rounded bottom-2 right-2 bg-black/50" datetime="PT478.848S">7:58</time><img src="https://indypod.brets.app/media/podcasts/lonedev/cover_thumbnail.webp" alt="Investing, Software Development &amp; Mental Health | EP #1" class="object-cover w-20 rounded-lg shadow-inner aspect-square" loading="lazy" /></div><a class="overflow-x-hidden text-sm hover:underline" href="/cp-admin/podcasts/2/episodes/3"><h2 class="inline-flex items-baseline w-full font-semibold gap-x-1 group"><abbr class="tracking-wider text-xs font-semibold text-skin-muted !no-underline border px-1 border-gray-500" title="Episode 01" data-tooltip="bottom">Ep. 01</abbr><span class="mr-1 truncate group-hover:underline">Investing, Software Development &amp; Mental Health | EP #1</span></h2><p class="text-xs whitespace-pre-wrap w-80 text-skin-muted line-clamp-2">Nothing planned. Something said. If you have topics that you want to explore or any feedback at all, hit me up on X @serious_bret. My DMs are open.</p></a></div></td><td class="px-4 py-2"><span title="2025-11-17 18:47:23" class="flex items-center px-1 font-semibold border rounded w-max text-pine-500 border-pine-500 bg-pine-50 text-sm">Published</span></td><td class="px-4 py-2">0</td><td class="px-4 py-2">0</td><td class="px-4 py-2"><button id="more-dropdown-3" type="button" class="inline-flex items-center p-1 rounded-full focus:ring-accent" data-dropdown="button" data-dropdown-target="more-dropdown-3-menu" aria-haspopup="true" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0 14c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2m0-7c-1.1 0-2 .9-2 2s.9 2 2 2s2-.9 2-2s-.9-2-2-2"/></svg></button>    <nav id="more-dropdown-3-menu"
+        class="absolute flex flex-col py-2 rounded-lg z-60 whitespace-nowrap text-skin-base border-contrast bg-elevated border-3"
+        aria-labelledby="more-dropdown-3"
+        data-dropdown="menu"
+        data-dropdown-placement="bottom-end"
+        data-dropdown-offset-x="0"
+        data-dropdown-offset-y="-24"><a href="https://indypod.brets.app/@lonedev/episodes/investing-software-development-and-mental-health-ep-1" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Go to page</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/3/edit" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Edit</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/3/embed" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Embeddable player</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/3/persons" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Persons</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/3/video-clips" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Video clips</a><a href="https://indypod.brets.app/cp-admin/podcasts/2/episodes/3/soundbites" class="px-4 py-1 hover:bg-highlight focus:ring-accent focus:ring-inset">Soundbites</a><hr class="my-2 border border-subtle">    <span class="inline-flex items-center px-4 py-1 font-semibold text-gray-400 cursor-not-allowed" data-tooltip="bottom" title="You must unpublish the episode before deleting it."><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10s-4.477 10-10 10M8.523 7.109A6 6 0 0 0 7.11 8.523l8.368 8.368a6 6 0 0 0 1.414-1.414z"/></svg><span class="ml-2">Delete</span></span></nav></td></tr>
+</tbody>
+</table></div>
+
+<nav aria-label="Page navigation">
+    <ul class="flex justify-center">
+        
+                    <li>
+                                    <span class="block px-4 py-2 font-semibold rounded-full text-accent-contrast bg-accent-base">
+                        1                    </span>
+                            </li>
+        
+            </ul>
+</nav>
+
+        </div>
+    </main>
+</body>
